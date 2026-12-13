@@ -1,28 +1,3 @@
-// const removeFromArray = function (arr, ...remove) {
-//   let removeItems = remove.flat(Infinity);
-//   let newArr = [];
-//   for (const e of arr) {
-    // console.log("e of arr:- ", e);
-
-    // for (const item of removeItems) {
-    //   for (let i = 0; i < removeItems.length; i++) {
-    //     if (e !== removeItems[i] && !newArr.includes(e)) {
-            
-        //   newArr.push(e);
-        //   console.log(i);
-//          ([1, 2, 3, 4], 2, 3, 4));
-          // console.log("item in item loop:-" ,item);
-          // console.log("e in item loop:- ", e);
-          // console.log("each push--" ,newArr);
-    //     } 
-    //   }
-    // }
-//   }
-//   return newArr;
-  // console.log( arguments);
-  // console.log(arr, removeItems);
-// };
-
 const removeFromArray = function (arr, ...remove) {
     let removeItems = remove.flat(Infinity)
 let newArr = [];
